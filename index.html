@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tabungan - Minimal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Tabungan</h1>
+
+    <form id="entryForm" class="card">
+      <div class="row">
+        <label for="description">Keterangan</label>
+        <input id="description" type="text" placeholder="Contoh: masuk gaji, jajan" required />
+      </div>
+
+      <div class="row two">
+        <div>
+          <label for="amount">Jumlah (Rp)</label>
+          <input id="amount" type="number" step="100" min="0" placeholder="10000" required />
+        </div>
+
+        <div>
+          <label for="date">Tanggal</label>
+          <input id="date" type="date" required />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="saveBtn" type="submit">Tambah & Simpan</button>
+        <button id="cancelEdit" type="button" class="muted hidden">Batal Edit</button>
+      </div>
+    </form>
+
+    <section class="card">
+      <h2>Riwayat</h2>
+      <ul id="list" class="list"></ul>
+      <div class="summary">
+        <div>Total: <span id="total">Rp 0</span></div>
+        <div class="note">Data disimpan pada browser (localStorage)</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
